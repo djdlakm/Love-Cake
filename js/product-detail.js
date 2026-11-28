@@ -297,6 +297,30 @@ document.querySelector('.btn-secondary')?.addEventListener('click', async (event
   animateCartFly(event.currentTarget);
 });
 
+document.querySelector('.btn-primary')?.addEventListener('click', async () => {
+  if (requestedProductId && requestedProductId.startsWith('BT-')) {
+    const products = await productDataPromise;
+    const product = products.find((item) => item.id === requestedProductId);
+    if (!product) return;
+    displayProduct(product);
+  }
+
+  const quantity = Math.max(1, Number(qtyInput.value) || 1);
+  const buyNowItem = {
+    id: selectedProduct.id,
+    name: selectedProduct.name,
+    price: selectedPrice,
+    category: selectedProduct.category,
+    accessories: [],
+    accessoryKey: '',
+    image: selectedProduct.image,
+    quantity,
+  };
+
+  localStorage.setItem('cart', JSON.stringify([buyNowItem]));
+  window.location.href = 'checkout.html';
+});
+
 function updateRecommendationControls() {
   if (!recommendationsTrack) return;
 
