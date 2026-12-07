@@ -626,6 +626,15 @@ html{scroll-behavior:smooth}
     font-size:16px;
   }
 
+  .checkout-page .receive-datetime input[type="date"],
+  .checkout-page .receive-datetime input[type="time"]{
+    width:100%;
+    min-width:0;
+    min-height:48px;
+    padding:12px;
+    font-size:16px;
+  }
+
   .checkout-page textarea{
     min-height:82px;
   }
