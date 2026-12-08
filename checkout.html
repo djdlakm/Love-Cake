@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Thanh toán | Love Cake</title>
-  <script src="https://kit.fontawesome.com/30260f1add.js" crossorigin="anonymous"></script>
+  <script src="https://kit.fontawesome.com/30260f1add.js" crossorigin="anonymous" defer></script>
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/checkout.css">
 </head>
@@ -49,7 +49,7 @@
                 type="tel"
                 inputmode="numeric"
                 autocomplete="tel-national"
-                placeholder="Nhập 10 chữ số"
+                placeholder="Nhập số điện thoại"
                 minlength="10"
                 maxlength="10"
                 pattern="[0-9]{10}"
@@ -62,10 +62,14 @@
             </label>
             <div class="receive-datetime">
               <label class="required-field">Ngày nhận bánh<em>*</em>
-                <input id="receiveDate" type="date" lang="vi" required>
+                <div class="receive-control-frame">
+                  <input id="receiveDate" type="date" lang="vi" required>
+                </div>
               </label>
               <label class="required-field">Giờ nhận bánh<em>*</em>
-                <input id="receiveHour" type="time" lang="vi" required>
+                <div class="receive-control-frame">
+                  <input id="receiveHour" type="time" lang="vi" required>
+                </div>
               </label>
             </div>
             <span id="receiveTimeError" class="field-error-message receive-time-error" aria-live="polite"></span>
@@ -119,25 +123,13 @@
               </label>
               <label class="required-field">Phường/Xã<em>*</em>
                 <select id="ward">
-                  <option value="">Chọn phường / xã</option>
-                  <option value="Phường Ba Đình">Phường Ba Đình</option>
-                  <option value="Phường Ngọc Hà">Phường Ngọc Hà</option>
-                  <option value="Phường Giảng Võ">Phường Giảng Võ</option>
+                  <option value="">Chọn Phường/Xã</option>
                   <option value="Phường Hoàn Kiếm">Phường Hoàn Kiếm</option>
-                  <option value="Phường Cửa Nam">Phường Cửa Nam</option>
-                  <option value="Phường Tây Hồ">Phường Tây Hồ</option>
-                  <option value="Phường Long Biên">Phường Long Biên</option>
-                  <option value="Phường Cầu Giấy">Phường Cầu Giấy</option>
-                  <option value="Phường Yên Hòa">Phường Yên Hòa</option>
-                  <option value="Phường Ô Chợ Dừa">Phường Ô Chợ Dừa</option>
-                  <option value="Phường Láng">Phường Láng</option>
+                  <option value="Phường Cầu Giấy">Phường Bắc Từ Liêm</option>
                   <option value="Phường Kim Liên">Phường Kim Liên</option>
                   <option value="Phường Đống Đa">Phường Đống Đa</option>
                   <option value="Phường Hai Bà Trưng">Phường Hai Bà Trưng</option>
-                  <option value="Phường Bạch Mai">Phường Bạch Mai</option>
-                  <option value="Phường Hoàng Mai">Phường Hoàng Mai</option>
                   <option value="Phường Thanh Xuân">Phường Thanh Xuân</option>
-                  <option value="Phường Hà Đông">Phường Hà Đông</option>
                 </select>
               </label>
               <label class="required-field">Địa chỉ cụ thể<em>*</em>
@@ -181,7 +173,7 @@
               <span class="circle"></span>
               <span class="pay-icon" aria-hidden="true"><i class="fa-solid fa-building-columns"></i></span>
               <span>
-                <strong>Chuyển khoản ngân hàng / Ví điện tử</strong>
+                <strong>Chuyển khoản ngân hàng/Ví điện tử</strong>
               </span>
               <span class="arrow">⌄</span>
             </label>
@@ -195,7 +187,7 @@
                 <strong>Nguyen Xuan Duc Duong</strong>
                 <p>Ngân hàng: <b>Techcombank</b></p>
                 <p>Số tài khoản: <b>8909 6908 2471</b></p>
-                <p>Nội dung CK: <b id="transferContent">Họ và tên người đặt + SĐT</b></p>
+                <p>Nội dung chuyển khoản: <b id="transferContent">Họ và tên người đặt + SĐT</b></p>
               </div>
             </div>
             <label class="payment-option">

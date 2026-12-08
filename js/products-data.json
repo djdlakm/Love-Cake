@@ -3,7 +3,7 @@
     "id": "HQT-001",
     "name": "Bánh Xoài Chanh Leo Tươi",
     "category": "Bánh hoa quả tươi",
-    "price": 342000,
+    "price": 339000,
     "originalPrice": 380000,
     "images": [
       "assets/img/Bánh hoa quả tươi/Bánh hoa quả tươi 1.png",
@@ -33,7 +33,7 @@
     "id": "HQT-002",
     "name": "Bánh Trà Đào Sữa Chua",
     "category": "Bánh hoa quả tươi",
-    "price": 351000,
+    "price": 359000,
     "originalPrice": 390000,
     "images": [
       "assets/img/Bánh hoa quả tươi/Bánh hoa quả tươi 2.png",
@@ -63,7 +63,7 @@
     "id": "HQT-003",
     "name": "Bánh Cherry Socola",
     "category": "Bánh hoa quả tươi",
-    "price": 378000,
+    "price": 379000,
     "originalPrice": 420000,
     "images": [
       "assets/img/Bánh hoa quả tươi/Bánh hoa quả tươi 3.png",
@@ -93,7 +93,7 @@
     "id": "BT-001",
     "name": "Bánh Bento Hộp Quà Nơ Kem Trắng",
     "category": "Bánh Bento",
-    "price": 108000,
+    "price": 109000,
     "originalPrice": 120000,
     "image": "assets/img/bento/bento-01.jpg",
     "description": "Món quà sinh nhật ngọt ngào gửi trao tâm ý với lớp kem màu hồng pastel dâu tây mịn màng. Bánh được thắt nơ kem nổi 3D màu trắng muốt đầy tinh tế, kết hợp cùng những hạt đường ngọc trai lấp lánh rực rỡ. Cốt bánh bông lan vani mềm ẩm đơm lớp kem bơ Normandie béo ngậy, tạo nên trải nghiệm vị giác đầy cuốn hút ngay từ miếng đầu tiên.",
@@ -118,7 +118,7 @@
     "id": "BT-002",
     "name": "Bánh Bento Dâu Tây Biểu Cảm Ngộ Nghĩnh",
     "category": "Bánh Bento",
-    "price": 112500,
+    "price": 119000,
     "originalPrice": 125000,
     "image": "assets/img/bento/bento-02.jpg",
     "description": "Chiếc bánh dành riêng cho những tín đồ mê dâu tây với những quả dâu Đà Lạt mọng nước được vẽ biểu cảm vui nhộn đầy cá tính. Sốt dâu tây nhà làm chua ngọt quyện cùng lớp kem tươi President thanh nhẹ và cốt bánh vani xốp mềm, mang lại dư vị tươi mát, sảng khoái và tràn đầy năng lượng cho tiệc sinh nhật.",
@@ -144,7 +144,7 @@
     "id": "BT-003",
     "name": "Bánh Bento Đôi Thỏ Mắt Tròn & Bánh Sinh Nhật Mini",
     "category": "Bánh Bento",
-    "price": 108000,
+    "price": 109000,
     "originalPrice": 120000,
     "image": "assets/img/bento/bento-03.jpg",
     "description": "Tạo hình hai chú thỏ kem 3D tai hồng siêu đáng yêu đang ngồi bên chiếc bánh sinh nhật mini tí hon. Sự kết hợp giữa cốt bánh bông lan mềm tan và lớp kem whipping vani ngọt dịu, thanh mát, điểm xuyết họa tiết trái tim pastel lãng mạn khiến chiếc bánh bento trở nên vô cùng ngọt ngào và thơ mộng.",
@@ -194,7 +194,7 @@
     "id": "BT-005",
     "name": "Bánh Bento Hoạt Hình Viền Kem Sò Sprinkle",
     "category": "Bánh Bento",
-    "price": 103500,
+    "price": 109000,
     "originalPrice": 115000,
     "image": "assets/img/bento/bento-05.jpg",
     "description": "Viền bánh được bắt bông kem sò uốn lượn tỉ mỉ đính hạt cốm đường rực rỡ sắc màu, ôm trọn nét vẽ nhân vật hoạt hình xinh xắn đội mũ tiệc sinh nhật. Hương vị kem tươi thơm ngậy hòa quyện hoàn hảo cùng cốt bánh mềm nhẹ tan ngậy trong miệng, mang đến trọn vẹn niềm vui cho buổi tiệc ngọt.",
@@ -219,7 +219,7 @@
     "id": "BT-006",
     "name": "Bánh Bento Mousse Xoài Tươi & Việt Quất",
     "category": "Bánh Bento",
-    "price": 112500,
+    "price": 119000,
     "originalPrice": 125000,
     "image": "assets/img/bento/bento-06.jpg",
     "description": "Dòng bánh Mousse mát lạnh thanh nhẹ với lớp mứt xoài vàng ươm mọng nước phủ tráng gương ở trung tâm. Mặt bánh đơm trái xoài chín cắt vuông cùng quả việt quất tươi chua thanh tự nhiên, cân bằng hoàn hảo với độ béo ngậy của kem tươi mousse vani dịu mát.",
@@ -246,7 +246,7 @@
     "id": "BT-007",
     "name": "Bánh Bento Vịt Kem 3D Tắm Hồ Mứt Xoài",
     "category": "Bánh Bento",
-    "price": 108000,
+    "price": 109000,
     "originalPrice": 120000,
     "image": "assets/img/bento/bento-07.jpg",
     "description": "Thiết kế sáng tạo với tạo hình 3D chú vịt kem trắng đang thư thái bơi giữa hồ gel mứt xoài vàng tươi óng ánh. Cốt bánh xốp mịn kết hợp xốt quả nhiệt đới chua dịu và kem phô mai béo nhẹ, vừa lạ mắt vừa mang tới trải nghiệm vị giác vô cùng sảng khoái.",
@@ -297,7 +297,7 @@
     "id": "BT-009",
     "name": "Bánh Bento Vintage Ruy Băng Hồng & Hạt Ngọc",
     "category": "Bánh Bento",
-    "price": 112500,
+    "price": 119000,
     "originalPrice": 125000,
     "image": "assets/img/bento/bento-09.jpg",
     "description": "Vẻ đẹp kiêu kỳ phong cách tiểu thư Vintage Pháp với nơ ruy băng lụa hồng thắt tinh tế quanh thân bánh, kết hợp dòng chữ uốn lượn và hạt đường ngọc trai trắng lấp lánh. Cốt bánh nhung mềm mịn tan chậm hòa cùng lớp kem President thơm ngậy quyến rũ.",
@@ -322,7 +322,7 @@
     "id": "BT-010",
     "name": "Bánh Bento Dáng Hoa Kem Tím & Việt Quất",
     "category": "Bánh Bento",
-    "price": 108000,
+    "price": 109000,
     "originalPrice": 120000,
     "image": "assets/img/bento/bento-10.jpg",
     "description": "Lớp kem trắng bắt viền uốn lượn dáng cánh hoa mềm mại, nâng đỡ những bông hoa kem tím pastel thanh lịch và trái việt quất tươi mọng nước. Cốt bánh vani ngọt dịu quyện cùng vị chua thanh dịu mát của việt quất, mang lại cảm giác trang nhã và cuốn hút cho bàn tiệc.",
@@ -348,7 +348,7 @@
     "id": "MC-001",
     "name": "Bánh Cuộn Happy Puppy",
     "category": "Mini Cake",
-    "price": 76500,
+    "price": 79000,
     "originalPrice": 85000,
     "images": [
       "assets/img/Minicake/Mini Cake 1.png",
@@ -374,7 +374,7 @@
     "id": "MC-002",
     "name": "Croissant",
     "category": "Mini Cake",
-    "price": 40500,
+    "price": 49000,
     "originalPrice": 45000,
     "images": [
       "assets/img/Minicake/Mini Cake 2.png"
@@ -423,7 +423,7 @@
     "id": "MC-004",
     "name": "Raisin Roll",
     "category": "Mini Cake",
-    "price": 43200,
+    "price": 49000,
     "originalPrice": 48000,
     "images": [
       "assets/img/Minicake/Mini Cake 4.png"
@@ -447,7 +447,7 @@
     "id": "MC-005",
     "name": "Butter Ttoek",
     "category": "Mini Cake",
-    "price": 49500,
+    "price": 59000,
     "originalPrice": 55000,
     "images": [
       "assets/img/Minicake/Mini Cake 5.png"
@@ -471,7 +471,7 @@
     "id": "MC-006",
     "name": "Su Vỏ Giòn Caramel",
     "category": "Mini Cake",
-    "price": 49500,
+    "price": 49000,
     "originalPrice": 55000,
     "images": [
       "assets/img/Minicake/Mini Cake 6.png"
@@ -496,7 +496,7 @@
     "id": "CC-001",
     "name": "Lotus Biscoff",
     "category": "Cheese Cake",
-    "price": 67500,
+    "price": 69000,
     "originalPrice": 75000,
     "images": [
       "assets/img/Cheese cake/Cheese Cake 1.png"
@@ -520,7 +520,7 @@
     "id": "CC-002",
     "name": "Strawberry Jam",
     "category": "Cheese Cake",
-    "price": 64800,
+    "price": 69000,
     "originalPrice": 72000,
     "images": [
       "assets/img/Cheese cake/Cheese Cake 2.png"
@@ -544,7 +544,7 @@
     "id": "CC-003",
     "name": "Blueberry Jam",
     "category": "Cheese Cake",
-    "price": 67500,
+    "price": 69000,
     "originalPrice": 75000,
     "images": [
       "assets/img/Cheese cake/Cheese Cake 3.png"
@@ -568,7 +568,7 @@
     "id": "CC-004",
     "name": "Cookie and Cream",
     "category": "Cheese Cake",
-    "price": 64800,
+    "price": 69000,
     "originalPrice": 72000,
     "images": [
       "assets/img/Cheese cake/Cheese Cake 4.png"
