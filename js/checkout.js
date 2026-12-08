@@ -145,27 +145,12 @@ function loadCart(){
 const $=id=>document.getElementById(id);
 const money=n=>new Intl.NumberFormat("vi-VN").format(Math.max(0,Math.round(n)))+"đ";
 
-const receiveControlDisplayValue=field=>{
-  if(field.type==="date"){
-    const match=/^(\d{4})-(\d{2})-(\d{2})$/.exec(field.value);
-    return match?`${match[3]}/${match[2]}/${match[1]}`:"";
-  }
-  if(field.type==="time"){
-    const match=/^(\d{2}):(\d{2})/.exec(field.value);
-    if(!match)return "";
-    const hour=Number(match[1]);
-    return `${hour%12||12}:${match[2]} ${hour>=12?"PM":"AM"}`;
-  }
-  return field.value;
-};
-
 const markFieldComplete=field=>{
   const hasValue=Boolean(field.value.trim());
   field.classList.toggle("has-value",hasValue);
   const controlFrame=field.closest(".receive-control-frame");
   if(controlFrame){
     controlFrame.classList.toggle("has-value",hasValue);
-    controlFrame.dataset.value=hasValue?receiveControlDisplayValue(field):"";
   }
 };
 
@@ -184,15 +169,6 @@ addressField.addEventListener("input",()=>markFieldComplete(addressField));
   markFieldComplete(field);
   field.addEventListener("input",()=>markFieldComplete(field));
   field.addEventListener("change",()=>markFieldComplete(field));
-});
-
-["receiveDate","receiveHour"].forEach(id=>{
-  const field=$(id);
-  field.addEventListener("click",event=>{
-    if(typeof field.showPicker!=="function")return;
-    event.preventDefault();
-    field.showPicker();
-  });
 });
 
 const phoneField=$("phone");
@@ -744,7 +720,7 @@ function fillInvoice(){
   const totals=calculateTotals();
   const paidByBank=pay==="online";
   const paymentMethod=paidByBank
-    ?"Chuyển khoản ngân hàng / Ví điện tử"
+    ?"Chuyển khoản ngân hàng/Ví điện tử"
     :"Tiền mặt khi nhận bánh (COD)";
   const paymentStatus=paidByBank
     ?"Chờ xác nhận thanh toán"
