@@ -635,6 +635,9 @@ html{scroll-behavior:smooth}
     padding:12px;
     font-size:16px;
     box-sizing:border-box;
+    -webkit-appearance:none;
+    appearance:none;
+    text-align:left;
   }
 
   .checkout-page .receive-datetime,
