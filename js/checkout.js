@@ -123,11 +123,11 @@ function loadCart(){
     if(!Array.isArray(items))return [];
     return items.map(item=>({
       name:String(item.name||item.title||item.productName||"").trim(),
-      price:Number(item.price??item.salePrice??item.unitPrice),
-      quantity:Number(item.quantity??item.qty??1),
+      price:Number(item.price!=null?item.price:item.salePrice!=null?item.salePrice:item.unitPrice),
+      quantity:Number(item.quantity!=null?item.quantity:item.qty!=null?item.qty:1),
       image:String(item.image||item.img||item.thumbnail||""),
       category:String(item.category||item.type||""),
-      size:String(item.size||item.customDetails?.size||""),
+      size:String(item.size||(item.customDetails&&item.customDetails.size)||""),
       customDetails:item.customDetails&&typeof item.customDetails==="object"
         ?item.customDetails
         :null,
@@ -145,7 +145,14 @@ function loadCart(){
 const $=id=>document.getElementById(id);
 const money=n=>new Intl.NumberFormat("vi-VN").format(Math.max(0,Math.round(n)))+"đ";
 
-const markFieldComplete=field=>field.classList.toggle("has-value",Boolean(field.value.trim()));
+const markFieldComplete=field=>{
+  const hasValue=Boolean(field.value.trim());
+  field.classList.toggle("has-value",hasValue);
+  const controlFrame=field.closest(".receive-control-frame");
+  if(controlFrame){
+    controlFrame.classList.toggle("has-value",hasValue);
+  }
+};
 
 ["city","ward"].forEach(id=>{
   const select=$(id);
@@ -161,6 +168,7 @@ addressField.addEventListener("input",()=>markFieldComplete(addressField));
   const field=$(id);
   markFieldComplete(field);
   field.addEventListener("input",()=>markFieldComplete(field));
+  field.addEventListener("change",()=>markFieldComplete(field));
 });
 
 const phoneField=$("phone");
@@ -369,8 +377,8 @@ function renderCart(){
       <div class="summary-img">${item.image?`<img src="${escapeCheckoutHTML(item.image)}" alt="">`:"🍰"}</div>
       <div>
         <strong>${escapeCheckoutHTML(item.name)}</strong>
-        ${item.customDetails?.toppingsText && item.customDetails.toppingsText !== 'Không lấy topping' ? `<small style="display:block; color:#9ca3af; font-size:11px;">Topping: ${escapeCheckoutHTML(item.customDetails.toppingsText)}</small>` : ''}
-        ${item.customDetails?.photosText ? `<small style="display:block; color:#9ca3af; font-size:11px;">Cắm ảnh mặt bánh: ${escapeCheckoutHTML(item.customDetails.photosText)}</small>` : ''}
+        ${item.customDetails && item.customDetails.toppingsText && item.customDetails.toppingsText !== 'Không lấy topping' ? `<small style="display:block; color:#9ca3af; font-size:11px;">Topping: ${escapeCheckoutHTML(item.customDetails.toppingsText)}</small>` : ''}
+        ${item.customDetails && item.customDetails.photosText ? `<small style="display:block; color:#9ca3af; font-size:11px;">Cắm ảnh mặt bánh: ${escapeCheckoutHTML(item.customDetails.photosText)}</small>` : ''}
         <small>${item.quantity} × ${money(item.price)}</small>
       </div>
       <b>${money(item.price*item.quantity)}</b>
@@ -392,7 +400,8 @@ $("cartList").addEventListener("click",e=>{
 });
 
 function receiveType(){
-  return document.querySelector('input[name="receiveType"]:checked')?.value||"delivery";
+  const selected=document.querySelector('input[name="receiveType"]:checked');
+  return selected?selected.value:"delivery";
 }
 function shippingFee(){
   return receiveType()==="pickup"?0:25000;
@@ -640,8 +649,8 @@ $("placeOrder").addEventListener("click",()=>{
     }
     orders.push({
       id:invoice.code,
-      userId:currentUser?.id||"",
-      email:currentUser?.email||"",
+      userId:currentUser&&currentUser.id||"",
+      email:currentUser&&currentUser.email||"",
       customerName:$("fullName").value.trim(),
       phone:$("phone").value.trim(),
       address:$("billAddress").textContent,
@@ -706,11 +715,12 @@ function fillInvoice(){
     </div>
   `).join("");
 
-  const pay=document.querySelector('input[name="payment"]:checked')?.value;
+  const selectedPayment=document.querySelector('input[name="payment"]:checked');
+  const pay=selectedPayment&&selectedPayment.value;
   const totals=calculateTotals();
   const paidByBank=pay==="online";
   const paymentMethod=paidByBank
-    ?"Chuyển khoản ngân hàng / Ví điện tử"
+    ?"Chuyển khoản ngân hàng/Ví điện tử"
     :"Tiền mặt khi nhận bánh (COD)";
   const paymentStatus=paidByBank
     ?"Chờ xác nhận thanh toán"
