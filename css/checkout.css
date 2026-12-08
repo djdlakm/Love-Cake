@@ -571,19 +571,18 @@ html{scroll-behavior:smooth}
   }
 
   .cart-product{
-    grid-template-columns:48px minmax(0,1fr) 28px;
+    grid-template-columns:54px minmax(0,1fr) auto 28px;
     grid-template-areas:
-      "image info remove"
-      "image price remove"
-      "qty qty qty";
+      "image info qty remove"
+      "image price qty remove";
     gap:7px 8px;
     padding:10px 0;
   }
 
   .cart-product .product-image{
     grid-area:image;
-    width:48px;
-    height:48px;
+    width:54px;
+    height:64px;
   }
 
   .cart-product .product-info{
@@ -628,11 +627,21 @@ html{scroll-behavior:smooth}
 
   .checkout-page .receive-datetime input[type="date"],
   .checkout-page .receive-datetime input[type="time"]{
+    display:block;
     width:100%;
+    max-width:100%;
     min-width:0;
     min-height:48px;
     padding:12px;
     font-size:16px;
+    box-sizing:border-box;
+  }
+
+  .checkout-page .receive-datetime,
+  .checkout-page .receive-datetime > label{
+    width:100%;
+    max-width:100%;
+    min-width:0;
   }
 
   .checkout-page textarea{
@@ -667,17 +676,27 @@ html{scroll-behavior:smooth}
 
   .online-box{
     align-items:center;
+    flex-direction:row;
+    gap:10px;
   }
 
-  .qr-placeholder,
+  .qr-placeholder{
+    width:clamp(96px,34vw,125px);
+    flex:none;
+  }
+
   .payment-qr{
-    width:min(145px,100%);
+    width:100%;
+    max-width:100%;
   }
 
   .bank-info{
-    width:100%;
+    flex:1;
+    width:auto;
     min-width:0;
     overflow-wrap:anywhere;
+    font-size:12px;
+    transform:translateY(-10px);
   }
 
   .summary{
