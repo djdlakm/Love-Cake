@@ -62,10 +62,14 @@
             </label>
             <div class="receive-datetime">
               <label class="required-field">Ngày nhận bánh<em>*</em>
-                <input id="receiveDate" type="date" lang="vi" required>
+                <div class="receive-control-frame">
+                  <input id="receiveDate" type="date" lang="vi" required>
+                </div>
               </label>
               <label class="required-field">Giờ nhận bánh<em>*</em>
-                <input id="receiveHour" type="time" lang="vi" required>
+                <div class="receive-control-frame">
+                  <input id="receiveHour" type="time" lang="vi" required>
+                </div>
               </label>
             </div>
             <span id="receiveTimeError" class="field-error-message receive-time-error" aria-live="polite"></span>
@@ -120,13 +124,11 @@
               <label class="required-field">Phường/Xã<em>*</em>
                 <select id="ward">
                   <option value="">Chọn Phường/Xã</option>
-                  <option value="Phường Giảng Võ">Phường Giảng Võ</option>
                   <option value="Phường Hoàn Kiếm">Phường Hoàn Kiếm</option>
                   <option value="Phường Cầu Giấy">Phường Cầu Giấy</option>
                   <option value="Phường Kim Liên">Phường Kim Liên</option>
                   <option value="Phường Đống Đa">Phường Đống Đa</option>
                   <option value="Phường Hai Bà Trưng">Phường Hai Bà Trưng</option>
-                  <option value="Phường Bạch Mai">Phường Bạch Mai</option>
                   <option value="Phường Thanh Xuân">Phường Thanh Xuân</option>
                 </select>
               </label>

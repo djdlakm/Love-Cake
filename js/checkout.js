@@ -145,7 +145,12 @@ function loadCart(){
 const $=id=>document.getElementById(id);
 const money=n=>new Intl.NumberFormat("vi-VN").format(Math.max(0,Math.round(n)))+"đ";
 
-const markFieldComplete=field=>field.classList.toggle("has-value",Boolean(field.value.trim()));
+const markFieldComplete=field=>{
+  const hasValue=Boolean(field.value.trim());
+  field.classList.toggle("has-value",hasValue);
+  const controlFrame=field.closest(".receive-control-frame");
+  if(controlFrame)controlFrame.classList.toggle("has-value",hasValue);
+};
 
 ["city","ward"].forEach(id=>{
   const select=$(id);
