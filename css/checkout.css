@@ -75,17 +75,33 @@ html{scroll-behavior:smooth}
   padding:10px 11px;color:var(--brown);outline:none;font-size:11px
 }
 .receive-control-frame{
+  position:relative;
   width:100%;max-width:100%;min-width:0;height:44px;margin-top:5px;
   overflow:hidden;border:1px solid #e8dce0;border-radius:8px;background:#fff
 }
+.receive-control-frame::before{
+  position:absolute;z-index:1;top:1px;right:36px;bottom:1px;left:1px;
+  display:flex;align-items:center;padding:0 10px;
+  background:inherit;color:#757575;font-size:14px;font-weight:400;
+  content:attr(data-placeholder);pointer-events:none
+}
+.receive-control-frame.has-value::before{display:none}
+.receive-control-frame.has-value::after{
+  position:absolute;z-index:1;top:1px;right:36px;bottom:1px;left:1px;
+  display:flex;align-items:center;padding:0 10px;
+  color:#18794e;font-size:14px;font-weight:700;text-align:left;
+  content:attr(data-value);pointer-events:none
+}
+.receive-control-icon{position:absolute;z-index:1;top:50%;right:12px;transform:translateY(-50%);color:#8f7a80;font-size:16px;pointer-events:none}
 .checkout-page .receive-control-frame input[type="date"],
 .checkout-page .receive-control-frame input[type="time"]{
-  display:block;width:100%;max-width:none;min-width:0;height:100%;min-height:0;
-  margin:0;padding:10px 11px;border:0;border-radius:0;background:transparent;
-  box-shadow:none;color:var(--brown);font-size:14px;text-align:left
+  position:absolute;z-index:2;inset:0;display:block;width:100%;max-width:none;min-width:0;height:100%;min-height:0;
+  margin:0;padding:0;border:0;border-radius:0;background:transparent;opacity:0;
+  box-shadow:none;color:transparent;font-size:14px;cursor:pointer
 }
 .receive-control-frame:focus-within{border-color:var(--color-brand-light);box-shadow:0 0 0 3px var(--color-brand-focus)}
 .checkout-page .receive-control-frame.has-value{border-color:#38a169;background:#f0fff4}
+.checkout-page .receive-control-frame.has-value:focus-within{box-shadow:0 0 0 3px rgb(56 161 105 / 25%)}
 .checkout-page .receive-control-frame input.has-value{border:0;background:transparent;color:#18794e;font-weight:700}
 .checkout-page textarea{resize:vertical;min-height:58px}
 .checkout-page #note{font-size:14px}
@@ -121,7 +137,7 @@ html{scroll-behavior:smooth}
 .receive-option.selected,.payment-option.selected{border:2px solid var(--pink);background:#fff8fa}
 .receive-option input,.payment-option input{position:absolute;opacity:0}
 .circle{
-  width:14px;height:14px;border:1.5px solid #cdbbc1;border-radius:50%;flex:none;position:relative
+  width:14px;height:14px;border:1.5px solid #cdbbc1;border-radius:50%;flex:none;position:relative;align-self:center
 }
 .selected .circle{border-color:var(--pink)}
 .selected .circle:after{
@@ -642,15 +658,27 @@ html{scroll-behavior:smooth}
     height:56px;
   }
 
+  .receive-control-frame::before{
+    font-size:16px;
+  }
+
+  .receive-control-frame.has-value::after{
+    font-size:16px;
+  }
+
   .checkout-page .receive-control-frame input[type="date"],
   .checkout-page .receive-control-frame input[type="time"]{
+    position:absolute;
+    inset:0;
     display:block;
     width:100%;
     max-width:none;
     min-width:0;
     height:100%;
     min-height:0;
-    padding:12px;
+    margin:0;
+    padding:0;
+    opacity:0;
     font-size:16px;
     box-sizing:border-box;
   }

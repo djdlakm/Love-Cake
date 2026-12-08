@@ -145,11 +145,28 @@ function loadCart(){
 const $=id=>document.getElementById(id);
 const money=n=>new Intl.NumberFormat("vi-VN").format(Math.max(0,Math.round(n)))+"đ";
 
+const receiveControlDisplayValue=field=>{
+  if(field.type==="date"){
+    const match=/^(\d{4})-(\d{2})-(\d{2})$/.exec(field.value);
+    return match?`${match[3]}/${match[2]}/${match[1]}`:"";
+  }
+  if(field.type==="time"){
+    const match=/^(\d{2}):(\d{2})/.exec(field.value);
+    if(!match)return "";
+    const hour=Number(match[1]);
+    return `${hour%12||12}:${match[2]} ${hour>=12?"PM":"AM"}`;
+  }
+  return field.value;
+};
+
 const markFieldComplete=field=>{
   const hasValue=Boolean(field.value.trim());
   field.classList.toggle("has-value",hasValue);
   const controlFrame=field.closest(".receive-control-frame");
-  if(controlFrame)controlFrame.classList.toggle("has-value",hasValue);
+  if(controlFrame){
+    controlFrame.classList.toggle("has-value",hasValue);
+    controlFrame.dataset.value=hasValue?receiveControlDisplayValue(field):"";
+  }
 };
 
 ["city","ward"].forEach(id=>{
@@ -166,6 +183,7 @@ addressField.addEventListener("input",()=>markFieldComplete(addressField));
   const field=$(id);
   markFieldComplete(field);
   field.addEventListener("input",()=>markFieldComplete(field));
+  field.addEventListener("change",()=>markFieldComplete(field));
 });
 
 const phoneField=$("phone");
