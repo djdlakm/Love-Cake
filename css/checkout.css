@@ -96,7 +96,7 @@ html{scroll-behavior:smooth}
 .checkout-page .receive-control-frame input[type="date"],
 .checkout-page .receive-control-frame input[type="time"]{
   position:absolute;z-index:2;inset:0;display:block;width:100%;max-width:none;min-width:0;height:100%;min-height:0;
-  margin:0;padding:0;border:0;border-radius:0;background:transparent;opacity:0;
+  margin:0;padding:0;border:0;border-radius:0;background:transparent;opacity:.01;
   box-shadow:none;color:transparent;font-size:14px;cursor:pointer
 }
 .receive-control-frame:focus-within{border-color:var(--color-brand-light);box-shadow:0 0 0 3px var(--color-brand-focus)}

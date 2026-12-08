@@ -186,6 +186,15 @@ addressField.addEventListener("input",()=>markFieldComplete(addressField));
   field.addEventListener("change",()=>markFieldComplete(field));
 });
 
+["receiveDate","receiveHour"].forEach(id=>{
+  const field=$(id);
+  field.addEventListener("click",event=>{
+    if(typeof field.showPicker!=="function")return;
+    event.preventDefault();
+    field.showPicker();
+  });
+});
+
 const phoneField=$("phone");
 const phoneError=$("phoneError");
 
