@@ -76,7 +76,7 @@ html{scroll-behavior:smooth}
 }
 .receive-control-frame{
   position:relative;
-  width:100%;max-width:100%;min-width:0;height:44px;margin-top:5px;
+  width:100%;max-width:100%;min-width:0;height:38px;margin-top:5px;
   overflow:hidden;border:1px solid #e8dce0;border-radius:8px;background:#fff
 }
 .receive-control-frame::before{
@@ -103,7 +103,7 @@ html{scroll-behavior:smooth}
 .checkout-page .receive-control-frame.has-value{border-color:#38a169;background:#f0fff4}
 .checkout-page .receive-control-frame.has-value:focus-within{box-shadow:0 0 0 3px rgb(56 161 105 / 25%)}
 .checkout-page .receive-control-frame input.has-value{border:0;background:transparent;color:#18794e;font-weight:700}
-.checkout-page textarea{resize:vertical;min-height:58px}
+.checkout-page textarea{height:38px;min-height:38px;resize:vertical}
 .checkout-page #note{font-size:14px}
 .checkout-page input:focus,.checkout-page select:focus,.checkout-page textarea:focus{border-color:var(--color-brand-light);box-shadow:0 0 0 3px var(--color-brand-focus)}
 .checkout-page input::placeholder,.checkout-page #note::placeholder{color:#757575;opacity:1}
@@ -655,15 +655,15 @@ html{scroll-behavior:smooth}
   }
 
   .checkout-page .receive-control-frame{
-    height:56px;
+    height:44px;
   }
 
   .receive-control-frame::before{
-    font-size:16px;
+    font-size:14px;
   }
 
   .receive-control-frame.has-value::after{
-    font-size:16px;
+    font-size:14px;
   }
 
   .checkout-page .receive-control-frame input[type="date"],
@@ -679,7 +679,7 @@ html{scroll-behavior:smooth}
     margin:0;
     padding:0;
     opacity:0;
-    font-size:16px;
+    font-size:14px;
     box-sizing:border-box;
   }
 
@@ -691,7 +691,8 @@ html{scroll-behavior:smooth}
   }
 
   .checkout-page textarea{
-    min-height:82px;
+    height:44px;
+    min-height:44px;
   }
 
   .checkout-page label.receive-option,
